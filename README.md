@@ -1,5 +1,6 @@
 # dbms-capstone-project
 🍽️ University Cafeteria Food Demand & Waste Management System
+            http://localhost:5173/
 
 Predict Demand. Cook the Right Amount. Waste Less.
 
